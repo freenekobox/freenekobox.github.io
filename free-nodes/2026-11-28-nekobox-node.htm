@@ -133,9 +133,9 @@
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的 DNS 模块如何提升解析速度？</h5></div>
     <div class="panel-body">
-        XTLS 模式通过减少冗余加密和握手次数，降低延迟，提高吞吐量。在高并发和短连接场景下，效率明显优于普通 TLS，同时保持数据安全性和隐蔽性。<hr />    </div>
+        V2Ray 内置 DNS 模块支持并行解析，可同时请求多个上游 DNS 服务器。用户可配置本地优先解析或远程解析策略，从而减少域名污染与延迟问题。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 的混淆和协议设置如何选择才能绕过封锁？</h5></div>
@@ -148,14 +148,14 @@
         Netch 可以结合节点延迟检测和策略组，将不同类型的流量分配到低延迟节点。提高网页、视频和游戏访问速度及稳定性，优化整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 如何导入 URL 格式的订阅？</h5></div>
+    <div class="panel-heading"><h5>Quantumult X 中自定义脚本导致规则异常，该如何恢复？</h5></div>
     <div class="panel-body">
-        在 Potatso Lite 的配置页点击“导入”，粘贴订阅链接并确认导入。系统会自动解析节点列表，可在主界面查看并选择不同线路。部分机场支持一键导入格式，省去手动配置步骤。<hr />    </div>
+        先停用或删除最近添加的自定义脚本，重启应用并观察网络行为是否恢复。若无法恢复，备份并重置配置为默认，然后逐个添加脚本以定位导致异常的具体脚本并修复。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 如何保证视频流畅播放？</h5></div>
+    <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
     <div class="panel-body">
-        WinXray 会结合延迟检测和策略组选择最佳节点转发视频流量。通过自动切换低延迟节点，可保证在线视频播放顺畅，减少卡顿和缓冲，提高整体体验。<hr />    </div>
+        XTLS 模式通过减少冗余加密和握手次数，降低延迟，提高吞吐量。在高并发和短连接场景下，效率明显优于普通 TLS，同时保持数据安全性和隐蔽性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekobox 是否可以管理多客户端节点？</h5></div>
@@ -163,24 +163,24 @@
         可以。Nekobox 与 Shadowsocks、Clash 等客户端独立运行，互不干扰。结合策略组使用，可灵活分配节点，实现多客户端管理和流量优化。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 如何保证视频流畅播放？</h5></div>
+    <div class="panel-body">
+        WinXray 会结合延迟检测和策略组选择最佳节点转发视频流量。通过自动切换低延迟节点，可保证在线视频播放顺畅，减少卡顿和缓冲，提高整体体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>如何备份 Clash 配置文件？</h5></div>
     <div class="panel-body">
         Clash 的配置文件通常位于程序目录或配置文件夹中（如 Windows 下的 .config/clash）。用户可直接复制该 YAML 文件以备份，也可将订阅链接保存，便于后续恢复或在其他设备上同步使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 DNS 模块如何提升解析速度？</h5></div>
-    <div class="panel-body">
-        V2Ray 内置 DNS 模块支持并行解析，可同时请求多个上游 DNS 服务器。用户可配置本地优先解析或远程解析策略，从而减少域名污染与延迟问题。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Quantumult X 中自定义脚本导致规则异常，该如何恢复？</h5></div>
-    <div class="panel-body">
-        先停用或删除最近添加的自定义脚本，重启应用并观察网络行为是否恢复。若无法恢复，备份并重置配置为默认，然后逐个添加脚本以定位导致异常的具体脚本并修复。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow 的 TUN 模式与系统代理有何区别？</h5></div>
     <div class="panel-body">
-        TUN 模式拦截系统 IP 层流量，实现全局代理，而系统代理通常只影响支持代理的应用。TUN 更适合游戏、视频和全局科学上网场景，保证所有流量通过节点，提高稳定性和速度。    </div>
+        TUN 模式拦截系统 IP 层流量，实现全局代理，而系统代理通常只影响支持代理的应用。TUN 更适合游戏、视频和全局科学上网场景，保证所有流量通过节点，提高稳定性和速度。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 如何导入 URL 格式的订阅？</h5></div>
+    <div class="panel-body">
+        在 Potatso Lite 的配置页点击“导入”，粘贴订阅链接并确认导入。系统会自动解析节点列表，可在主界面查看并选择不同线路。部分机场支持一键导入格式，省去手动配置步骤。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -228,16 +228,16 @@
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-10-20-nekobox-node.htm" title="10月20日 - 最高速度20.8M/S，2025年Nekobox每天更新免费节点订阅地址">10月20日 - 最高速度20.8M/S，2025年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-nekobox-node.htm" title="11月8日 - 最高速度18.1M/S，2026年Nekobox每天更新免费节点订阅地址">11月8日 - 最高速度18.1M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-15.htm" title="11月15日 - 最高速度20.8M/S，2026年Nekobox每天更新免费节点订阅地址">11月15日 - 最高速度20.8M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-28-nekobox-node.htm" title="10月28日 - 最高速度19.4M/S，2025年Nekobox每天更新免费节点订阅地址">10月28日 - 最高速度19.4M/S，2025年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-18-nekobox-node.htm" title="11月18日 - 最高速度22.6M/S，2026年Nekobox每天更新免费节点订阅地址">11月18日 - 最高速度22.6M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-nekobox-github.htm" title="11月12日 - 最高速度19.9M/S，2026年Nekobox每天更新免费节点订阅地址">11月12日 - 最高速度19.9M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-today-nekobox-node.htm" title="11月20日 - 最高速度18.1M/S，2026年Nekobox每天更新免费节点订阅地址">11月20日 - 最高速度18.1M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/nekobox-node-share-2026-11-29.htm" title="11月29日 - 最高速度18.8M/S，2026年Nekobox每天更新免费节点订阅地址">11月29日 - 最高速度18.8M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/nekobox-node-github-2026-11-11.htm" title="11月11日 - 最高速度20.5M/S，2026年Nekobox每天更新免费节点订阅地址">11月11日 - 最高速度20.5M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-4-free-nekobox-node.htm" title="11月4日 - 最高速度23M/S，2025年Nekobox每天更新免费节点订阅地址">11月4日 - 最高速度23M/S，2025年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-subscribe-node.htm" title="11月14日 - 最高速度19.3M/S，2026年Nekobox每天更新免费节点订阅地址">11月14日 - 最高速度19.3M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/latest-nekobox-node-2026-10-25.htm" title="10月25日 - 最高速度18.6M/S，2025年Nekobox每天更新免费节点订阅地址">10月25日 - 最高速度18.6M/S，2025年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-4-nekobox-github.htm" title="12月4日 - 最高速度19M/S，2026年Nekobox每天更新免费节点订阅地址">12月4日 - 最高速度19M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-nekobox-node.htm" title="11月18日 - 最高速度22.6M/S，2026年Nekobox每天更新免费节点订阅地址">11月18日 - 最高速度22.6M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-15.htm" title="11月15日 - 最高速度20.8M/S，2026年Nekobox每天更新免费节点订阅地址">11月15日 - 最高速度20.8M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-today-nekobox-node.htm" title="11月20日 - 最高速度18.1M/S，2026年Nekobox每天更新免费节点订阅地址">11月20日 - 最高速度18.1M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-nekobox-node-2026-11-25.htm" title="11月25日 - 最高速度19.7M/S，2026年Nekobox每天更新免费节点订阅地址">11月25日 - 最高速度19.7M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-7.htm" title="11月7日 - 最高速度19.3M/S，2025年Nekobox每天更新免费节点订阅地址">11月7日 - 最高速度19.3M/S，2025年Nekobox每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/nekobox-node-windows-2026-12-1.htm" title="12月1日 - 最高速度22.5M/S，2026年Nekobox每天更新免费节点订阅地址">12月1日 - 最高速度22.5M/S，2026年Nekobox每天更新免费节点订阅地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -249,10 +249,10 @@
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">27</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">6</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
